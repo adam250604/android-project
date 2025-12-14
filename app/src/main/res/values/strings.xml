@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotel Management</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Full Name</string>
+    <string name="phone">Phone</string>
+    <string-array name="user_roles">
+        <item>CLIENT</item>
+        <item>RECEPTIONIST</item>
+        <item>MANAGER</item>
+    </string-array>
+    <string-array name="room_types">
+        <item>Standard</item>
+        <item>Deluxe</item>
+        <item>Suite</item>
+        <item>Executive</item>
+        <item>Presidential</item>
+    </string-array>
+    <string-array name="room_statuses">
+        <item>Available</item>
+        <item>Occupied</item>
+        <item>Maintenance</item>
+    </string-array>
+</resources>

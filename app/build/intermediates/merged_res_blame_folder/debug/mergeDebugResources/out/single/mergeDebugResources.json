@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_dashboard_client.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_dashboard_client.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_item_password_request.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/item_password_request.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_bookings.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_bookings.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_item_staff.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/item_staff.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/drawable_button_rounded.xml.flat",
+        "source": "com.example.hotelapp-main-38:/drawable/button_rounded.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_add_staff.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_add_staff.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_dashboard_manager.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_dashboard_manager.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_add_room.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_add_room.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_item_booking.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/item_booking.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_dialog_booking.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/dialog_booking.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_login.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_hotel_configuration.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_hotel_configuration.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_item_room.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/item_room.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_dialog_reset_password.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/dialog_reset_password.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/drawable_bottom_nav_colors.xml.flat",
+        "source": "com.example.hotelapp-main-38:/drawable/bottom_nav_colors.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_rooms.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_rooms.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_dashboard_receptionist.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_dashboard_receptionist.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_register.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_fragment_profile.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/layout_activity_edit_profile.xml.flat",
+        "source": "com.example.hotelapp-main-38:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/drawable_spinner_background.xml.flat",
+        "source": "com.example.hotelapp-main-38:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.example.hotelapp-debug-36:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.hotelapp-main-38:/menu/bottom_nav_menu.xml"
+    }
+]

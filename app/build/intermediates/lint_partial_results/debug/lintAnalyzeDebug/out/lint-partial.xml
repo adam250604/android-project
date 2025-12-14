@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.hotelapp.LoginActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.maintenanceColor"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="8"
+            column="12"
+            startOffset="301"
+            endLine="8"
+            endColumn="35"
+            endOffset="324"/>
+        <location id="R.color.occupiedColor"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="7"
+            column="12"
+            startOffset="253"
+            endLine="7"
+            endColumn="32"
+            endOffset="273"/>
+        <location id="R.color.pendingColor"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="9"
+            column="12"
+            startOffset="352"
+            endLine="9"
+            endColumn="31"
+            endOffset="371"/>
+        <location id="R.string.app_name"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="3"
+            column="13"
+            startOffset="63"
+            endLine="3"
+            endColumn="28"
+            endOffset="78"/>
+        <location id="R.string.confirm_password"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="8"
+            column="13"
+            startOffset="289"
+            endLine="8"
+            endColumn="36"
+            endOffset="312"/>
+        <location id="R.string.email"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="6"
+            column="13"
+            startOffset="203"
+            endLine="6"
+            endColumn="25"
+            endOffset="215"/>
+        <location id="R.string.login"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="117"
+            endLine="4"
+            endColumn="25"
+            endOffset="129"/>
+        <location id="R.string.name"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="9"
+            column="13"
+            startOffset="351"
+            endLine="9"
+            endColumn="24"
+            endOffset="362"/>
+        <location id="R.string.password"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="7"
+            column="13"
+            startOffset="243"
+            endLine="7"
+            endColumn="28"
+            endOffset="258"/>
+        <location id="R.string.phone"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="10"
+            column="13"
+            startOffset="394"
+            endLine="10"
+            endColumn="25"
+            endOffset="406"/>
+        <location id="R.string.register"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="5"
+            column="13"
+            startOffset="157"
+            endLine="5"
+            endColumn="28"
+            endOffset="172"/>
+        <entry
+            name="model"
+            string="array[user_roles(U)],color[primaryColor(U),textColorSecondary(U),backgroundColor(U),textColorPrimary(U),secondaryColor(U),cardColor(U),accentColor(U),availableColor(U),occupiedColor(D),maintenanceColor(D),pendingColor(D)],drawable[bottom_nav_colors(U)],id[tvTitle(U),tilName(U),etName(U),tilEmail(U),etEmail(U),tilPhone(U),etPhone(U),tilPassword(U),etPassword(U),btnAdd(U),fragment_container(U),bottomNavigation(U),logoImageView(U),tvLoginTitle(U),tvRoleLabel(U),spinnerRole(U),btnLogin(U),btnRegister(U),tvRegisterTitle(U),tilConfirmPassword(U),etConfirmPassword(U),tvStaffNote(U),recyclerBookings(U),tvClientWelcome(U),btnBookRoom(U),btnMyBooking(U),btnHistory(U),tvManagerTitle(D),cardOccupancy(D),tvOccupancyRate(U),cardBookings(D),tvTotalBookings(U),btnAddReceptionist(U),recyclerStaff(U),tvReceptionWelcome(D),tvAvailableRooms(U),tvCheckIns(U),tvCheckOuts(U),btnManageRooms(U),btnManageBookings(U),tvName(U),tvEmail(U),tvPhone(U),tvRole(U),btnManageStaff(U),btnLogout(U),recyclerRooms(U),tvBookingClient(U),tvBookingRoom(U),tvBookingDates(U),tvBookingStatus(U),tvRoomNumber(U),tvRoomType(U),tvRoomStatus(U),menu_dashboard(U),menu_rooms(U),menu_bookings(U),menu_profile(U)],layout[activity_add_staff(U),activity_dashboard(U),activity_login(U),activity_register(U),fragment_bookings(U),fragment_dashboard_client(U),fragment_dashboard_manager(U),fragment_dashboard_receptionist(U),fragment_profile(U),fragment_rooms(U),item_booking(U),item_room(U)],menu[bottom_nav_menu(U)],string[app_name(D),login(D),register(D),email(D),password(D),confirm_password(D),name(D),phone(D)],style[Theme_HotelApp(U),Theme_MaterialComponents_Light_NoActionBar(R)];c^1^2,47^3^4^d^e^10^12^5^6^14,48^c^53,49^3^1^4^19^1a^1b^1c^10^6^14^5^1d,4a^3^4^1f^e^10^12^14^2^20^5^6^22,4c^3^4^5^6^1^7,4d^3^4^5^6^7,4e^3^4^8^6^1^7^5,4f^3^4^2^5^6^1,51^4^2,52^4^2,5c^5d^1^6^5^3;;;"/>
+    </map>
+
+</incidents>

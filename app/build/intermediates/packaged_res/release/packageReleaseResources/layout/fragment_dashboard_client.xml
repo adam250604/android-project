@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/backgroundColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvClientWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/textColorPrimary" />
+
+        <Button
+            android:id="@+id/btnBookRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book a Room"
+            android:backgroundTint="@color/secondaryColor"
+            android:textColor="@color/cardColor"
+            android:layout_marginTop="24dp"
+            app:cornerRadius="12dp" />
+
+        <Button
+            android:id="@+id/btnMyBooking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Active Booking"
+            android:backgroundTint="@color/primaryColor"
+            android:textColor="@color/cardColor"
+            android:layout_marginTop="16dp"
+            app:cornerRadius="12dp" />
+
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Booking History"
+            android:backgroundTint="@color/accentColor"
+            android:textColor="@color/cardColor"
+            android:layout_marginTop="16dp"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+</ScrollView>

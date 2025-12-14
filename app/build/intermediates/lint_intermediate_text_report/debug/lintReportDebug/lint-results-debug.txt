@@ -1,0 +1,420 @@
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:12: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 34
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdkVersion specifies that it has been tested with,
+   various compatibility modes kick in. This ensures that your application
+   continues to work, but it may look out of place. For example, if the
+   targetSdkVersion is less than 14, your app may get an option button in the
+   UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:7: Warning: A newer version of compileSdkVersion than 34 is available: 36 [GradleDependency]
+    compileSdk 34
+    ~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:31: Warning: A newer version of androidx.core:core than 1.13.0 is available: 1.17.0 [GradleDependency]
+    implementation 'androidx.core:core:1.13.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:32: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:33: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation 'com.google.android.material:material:1.11.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:34: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:35: Warning: A newer version of androidx.recyclerview:recyclerview than 1.3.2 is available: 1.4.0 [GradleDependency]
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:40: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel than 2.8.1 is available: 2.10.0 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-viewmodel:$lifecycle_version"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:41: Warning: A newer version of androidx.lifecycle:lifecycle-livedata than 2.8.1 is available: 2.10.0 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-livedata:$lifecycle_version"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:43: Warning: A newer version of androidx.lifecycle:lifecycle-common-java8 than 2.8.1 is available: 2.10.0 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-common-java8:$lifecycle_version"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:44: Warning: A newer version of androidx.lifecycle:lifecycle-process than 2.8.1 is available: 2.10.0 [GradleDependency]
+    implementation "androidx.lifecycle:lifecycle-process:$lifecycle_version"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:47: Warning: A newer version of androidx.room:room-runtime than 2.7.0 is available: 2.8.4 [GradleDependency]
+    implementation 'androidx.room:room-runtime:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\build.gradle:48: Warning: A newer version of androidx.room:room-compiler than 2.7.0 is available: 2.8.4 [GradleDependency]
+    annotationProcessor 'androidx.room:room-compiler:2.7.0'
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\BookingAdapter.java:22: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\RoomAdapter.java:28: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\StaffAdapter.java:43: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:6: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:7: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:6: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_client.xml:7: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:7: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:7: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_profile.xml:6: Warning: Possible overdraw: Root element paints background @color/backgroundColor with a theme that also paints a background (inferred theme is @style/Theme.HotelApp) [Overdraw]
+    android:background="@color/backgroundColor">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\colors.xml:7: Warning: The resource R.color.occupiedColor appears to be unused [UnusedResources]
+    <color name="occupiedColor">#EF4444</color>
+           ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\colors.xml:8: Warning: The resource R.color.maintenanceColor appears to be unused [UnusedResources]
+    <color name="maintenanceColor">#F97316</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\colors.xml:9: Warning: The resource R.color.pendingColor appears to be unused [UnusedResources]
+    <color name="pendingColor">#EAB308</color>
+           ~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:3: Warning: The resource R.string.app_name appears to be unused [UnusedResources]
+    <string name="app_name">Hotel Management</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.login appears to be unused [UnusedResources]
+    <string name="login">Login</string>
+            ~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:5: Warning: The resource R.string.register appears to be unused [UnusedResources]
+    <string name="register">Register</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:6: Warning: The resource R.string.email appears to be unused [UnusedResources]
+    <string name="email">Email</string>
+            ~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:7: Warning: The resource R.string.password appears to be unused [UnusedResources]
+    <string name="password">Password</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:8: Warning: The resource R.string.confirm_password appears to be unused [UnusedResources]
+    <string name="confirm_password">Confirm Password</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:9: Warning: The resource R.string.name appears to be unused [UnusedResources]
+    <string name="name">Full Name</string>
+            ~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\values\strings.xml:10: Warning: The resource R.string.phone appears to be unused [UnusedResources]
+    <string name="phone">Phone</string>
+            ~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\AndroidManifest.xml:3: Warning: Should explicitly set android:icon, there is no default [MissingApplicationIcon]
+    <application
+     ~~~~~~~~~~~
+
+   Explanation for issues of type "MissingApplicationIcon":
+   You should set an icon for the application as whole because there is no
+   default. This attribute must be set as a reference to a drawable resource
+   containing the image (for example @drawable/icon).
+
+   https://developer.android.com/studio/publish/preparing#publishing-configure
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\BookingAdapter.java:37: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvDates.setText(booking.getStartDate() + " to " + booking.getEndDate());
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\BookingAdapter.java:37: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvDates.setText(booking.getStartDate() + " to " + booking.getEndDate());
+                                                        ~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\DashboardFragment.java:57: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvWelcome.setText("Welcome, " + user.getName());
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\DashboardFragment.java:57: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvWelcome.setText("Welcome, " + user.getName());
+                              ~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\DashboardFragment.java:161: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                tvOccupancyRate.setText(occupancy + "%");
+                                        ~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\ProfileFragment.java:43: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                tvRole.setText("Role: " + user.getRole());
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\java\com\example\hotelapp\ProfileFragment.java:43: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                tvRole.setText("Role: " + user.getRole());
+                               ~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:17: Warning: Hardcoded string "Add Receptionist", should use @string resource [HardcodedText]
+            android:text="Add Receptionist"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:38: Warning: Hardcoded string "Full Name", should use @string resource [HardcodedText]
+                android:hint="Full Name" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:54: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+                android:hint="Email"
+                ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:71: Warning: Hardcoded string "Phone", should use @string resource [HardcodedText]
+                android:hint="Phone"
+                ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:88: Warning: Hardcoded string "Password", should use @string resource [HardcodedText]
+                android:hint="Password"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_add_staff.xml:96: Warning: Hardcoded string "Add Receptionist", should use @string resource [HardcodedText]
+            android:text="Add Receptionist"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:14: Warning: Hardcoded string "Logo", should use @string resource [HardcodedText]
+        android:contentDescription="Logo"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:24: Warning: Hardcoded string "Login", should use @string resource [HardcodedText]
+        android:text="Login"
+        ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:37: Warning: Hardcoded string "Select Role", should use @string resource [HardcodedText]
+        android:text="Select Role"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:66: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+            android:hint="Email"
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:83: Warning: Hardcoded string "Password", should use @string resource [HardcodedText]
+            android:hint="Password"
+            ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:91: Warning: Hardcoded string "Login", should use @string resource [HardcodedText]
+        android:text="Login"
+        ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_login.xml:103: Warning: Hardcoded string "Register", should use @string resource [HardcodedText]
+        android:text="Register"
+        ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:16: Warning: Hardcoded string "Register", should use @string resource [HardcodedText]
+            android:text="Register"
+            ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:37: Warning: Hardcoded string "Full Name", should use @string resource [HardcodedText]
+                android:hint="Full Name" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:53: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+                android:hint="Email"
+                ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:70: Warning: Hardcoded string "Phone", should use @string resource [HardcodedText]
+                android:hint="Phone"
+                ~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:87: Warning: Hardcoded string "Password", should use @string resource [HardcodedText]
+                android:hint="Password"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:104: Warning: Hardcoded string "Confirm Password", should use @string resource [HardcodedText]
+                android:hint="Confirm Password"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:112: Warning: Hardcoded string "Staff accounts are created by the hotel manager.", should use @string resource [HardcodedText]
+            android:text="Staff accounts are created by the hotel manager."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\activity_register.xml:125: Warning: Hardcoded string "Register", should use @string resource [HardcodedText]
+            android:text="Register"
+            ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\menu\bottom_nav_menu.xml:6: Warning: Hardcoded string "Dashboard", should use @string resource [HardcodedText]
+        android:title="Dashboard" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\menu\bottom_nav_menu.xml:10: Warning: Hardcoded string "Rooms", should use @string resource [HardcodedText]
+        android:title="Rooms" />
+        ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\menu\bottom_nav_menu.xml:14: Warning: Hardcoded string "Bookings", should use @string resource [HardcodedText]
+        android:title="Bookings" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\menu\bottom_nav_menu.xml:18: Warning: Hardcoded string "Profile", should use @string resource [HardcodedText]
+        android:title="Profile" />
+        ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_client.xml:18: Warning: Hardcoded string "Welcome", should use @string resource [HardcodedText]
+            android:text="Welcome"
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_client.xml:27: Warning: Hardcoded string "Book a Room", should use @string resource [HardcodedText]
+            android:text="Book a Room"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_client.xml:37: Warning: Hardcoded string "My Active Booking", should use @string resource [HardcodedText]
+            android:text="My Active Booking"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_client.xml:47: Warning: Hardcoded string "Booking History", should use @string resource [HardcodedText]
+            android:text="Booking History"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:18: Warning: Hardcoded string "Dashboard", should use @string resource [HardcodedText]
+            android:text="Dashboard"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:42: Warning: Hardcoded string "Occupancy Rate", should use @string resource [HardcodedText]
+                    android:text="Occupancy Rate"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:50: Warning: Hardcoded string "85%", should use @string resource [HardcodedText]
+                    android:text="85%"
+                    ~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:77: Warning: Hardcoded string "Total Bookings", should use @string resource [HardcodedText]
+                    android:text="Total Bookings"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:85: Warning: Hardcoded string "124", should use @string resource [HardcodedText]
+                    android:text="124"
+                    ~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:97: Warning: Hardcoded string "Manage Staff", should use @string resource [HardcodedText]
+            android:text="Manage Staff"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_manager.xml:107: Warning: Hardcoded string "Add Receptionist", should use @string resource [HardcodedText]
+            android:text="Add Receptionist"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:18: Warning: Hardcoded string "Dashboard", should use @string resource [HardcodedText]
+            android:text="Dashboard"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:41: Warning: Hardcoded string "Available Rooms", should use @string resource [HardcodedText]
+                    android:text="Available Rooms"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:49: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                    android:text="0"
+                    ~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:75: Warning: Hardcoded string "Today's Check-ins", should use @string resource [HardcodedText]
+                    android:text="Today's Check-ins"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:83: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                    android:text="0"
+                    ~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:109: Warning: Hardcoded string "Today's Check-outs", should use @string resource [HardcodedText]
+                    android:text="Today's Check-outs"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:117: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                    android:text="0"
+                    ~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:129: Warning: Hardcoded string "Manage Rooms", should use @string resource [HardcodedText]
+            android:text="Manage Rooms"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_dashboard_receptionist.xml:139: Warning: Hardcoded string "Manage Bookings", should use @string resource [HardcodedText]
+            android:text="Manage Bookings"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_profile.xml:17: Warning: Hardcoded string "Profile", should use @string resource [HardcodedText]
+            android:text="Profile"
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_profile.xml:71: Warning: Hardcoded string "Manage Staff", should use @string resource [HardcodedText]
+            android:text="Manage Staff"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\fragment_profile.xml:81: Warning: Hardcoded string "Logout", should use @string resource [HardcodedText]
+            android:text="Logout"
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_booking.xml:20: Warning: Hardcoded string "Client ID: 1", should use @string resource [HardcodedText]
+            android:text="Client ID: 1"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_booking.xml:28: Warning: Hardcoded string "Room: 101", should use @string resource [HardcodedText]
+            android:text="Room: 101"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_booking.xml:36: Warning: Hardcoded string "Dates: 2025-01-01 to 2025-01-05", should use @string resource [HardcodedText]
+            android:text="Dates: 2025-01-01 to 2025-01-05"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_booking.xml:44: Warning: Hardcoded string "Status: Confirmed", should use @string resource [HardcodedText]
+            android:text="Status: Confirmed"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_room.xml:21: Warning: Hardcoded string "101", should use @string resource [HardcodedText]
+            android:text="101"
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_room.xml:30: Warning: Hardcoded string "Deluxe", should use @string resource [HardcodedText]
+            android:text="Deluxe"
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\farha\AndroidStudioProjects\App\app\src\main\res\layout\item_room.xml:38: Warning: Hardcoded string "Available", should use @string resource [HardcodedText]
+            android:text="Available"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 97 warnings
